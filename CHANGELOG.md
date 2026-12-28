@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 (2026-12-28)
+
+- **Zero Raw PII Persistence**: Redacted phone numbers, WeChat IDs (`wxid_`), national IDs, emails, and `@handles` are now salted-hashed before writing to disk (`0o700` dirs / `0o600` files) with read-only `HOME` sandbox fallback.
+- **Editable Style Card & Demo Isolation**: Added inline Style Card editing (custom descriptors with verbatim post picker, taboo words, fixed terms, emoji cap), account rename/delete, topic edit/delete, and isolated in-memory `demo-creator` sandbox with zero free-use consumption.
+- **Smoothed Voice Distance & Session Deduplication**: Refined phrase-boundary catchphrase extraction, smoothed Burrows' Delta variance floor for reliable on-voice vs. off-voice scoring, validated inputs before charging quota, and deduplicated repeated revisions on the same draft session.
+- **Bilingual UI, Accessibility & Cross-Platform Hardening**: Fixed English SVG chart label clipping and bilingual diagnostics, achieved 20/20 WCAG 2.1 AA contrast pairs and 0px horizontal overflow down to 390px sidebars, added WAI-ARIA keyboard tab navigation, and verified across macOS and Windows DeepSeek Harness (`0.3.0-rc.4`/`0.3.0-rc.5`/`0.4.0-rc.1`).
+
 ## 0.1.1 (2026-12-28)
 
 - Fixed WeChat Pay QR codes getting cut off in short sidebars. A checkout view is counted only after the code loads and is visible.

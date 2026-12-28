@@ -32,7 +32,7 @@ npx -y writing-style-content-analytics-penprint-mcp@latest install
 
 ### VS Code, Cursor, Windsurf and TRAE Extension
 
-Install **`Writing Style & Content Analytics · PenPrint`** (`inkmap.penprint-vscode`) from **VS Code Marketplace** or **Open VSX**, or download `penprint-0.1.0.vsix` from GitHub Releases, then click **PenPrint** in the bottom status bar to open the local studio.
+Install **`Writing Style & Content Analytics · PenPrint`** (`inkmap.penprint-vscode`) from **VS Code Marketplace** or **Open VSX**, or download `penprint-0.1.2.vsix` from GitHub Releases, then click **PenPrint** in the bottom status bar to open the local studio.
 
 ## 能做什么
 
