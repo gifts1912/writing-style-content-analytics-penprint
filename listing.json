@@ -1,0 +1,88 @@
+{
+  "name": "penprint",
+  "displayName": "Writing Style & Content Analytics · PenPrint",
+  "displayNameShort": "Writing Style · PenPrint",
+  "displayNameZh": "写作风格学习与账号复盘 · PenPrint",
+  "displayNameMiniZh": "写作风格学习·PenPrint",
+  "description": "Writing style & content analytics for creators: learn your brand voice from past posts, find what works from Xiaohongshu, WeChat or Douyin exports (CSV, Excel), suggest topics not covered, check drafts sound like you. Local.",
+  "descriptionZh": "写作风格学习与账号复盘：从旧稿做文风学习生成风格卡，读小红书、公众号、抖音后台导出的Excel或CSV做数据复盘，挖掘爆款选题与选题灵感并与旧稿查重，检查新稿像不像你；数据存本机。",
+  "githubDescription": "Writing style & content analytics for DeepSeek Harness, Cursor & Claude Code. DeepSeek Harness 写作风格学习、账号复盘与爆款选题插件：build a local style card from your own posts, analyze CSV/Excel exports, check drafts against your voice.",
+  "capabilities": [
+    "Learn your writing style from your own past posts into an editable style card with verified excerpt anchors and toggle switches",
+    "Import Xiaohongshu, WeChat or Douyin CSV/Excel exports with column-synonym confirmation and match them to past posts",
+    "Analyze what works using ratios, recent-10 median relative index, permutation tests, BH correction and small-sample warnings",
+    "Generate topic ideas backed by pattern IDs or masked reader comments, checked against old posts with exact 3-gram Jaccard deduplication",
+    "Check new drafts for item-by-item style drift across isolated per-account profiles stored locally on your computer"
+  ],
+  "capabilitiesZh": [
+    "从你自己的旧稿学习文风，生成可编辑的风格卡（带逐字核对的原文摘录锚点与防过拟合开关）",
+    "导入小红书、公众号、抖音后台导出的 CSV/Excel 数据表，支持列名确认映射并与旧稿关联",
+    "用比率、相对表现指数、中位数置换检验、BH 校正和小样本拦截做数据复盘",
+    "生成带规律依据或打码评论出处的选题灵感，并与旧稿做精确 3-gram Jaccard 查重",
+    "逐项检查新稿与自身文风的偏差，支持多账号数据隔离存储于本机"
+  ],
+  "keywords": [
+    "写作风格学习",
+    "账号复盘",
+    "写作风格",
+    "文风",
+    "文风学习",
+    "数据复盘",
+    "选题灵感",
+    "爆款选题",
+    "选题",
+    "复盘",
+    "风格卡",
+    "自媒体",
+    "新榜",
+    "千瓜",
+    "writing style",
+    "style",
+    "content analytics",
+    "brand voice",
+    "style guide",
+    "topic ideas",
+    "creator analytics",
+    "xiaohongshu",
+    "deepseek",
+    "mcp",
+    "penprint"
+  ],
+  "coreTerms": [
+    "style"
+  ],
+  "githubTopics": [
+    "style",
+    "writing-style",
+    "brand-voice",
+    "style-guide",
+    "content-analytics",
+    "creator-analytics",
+    "analytics",
+    "topic-ideas",
+    "stylometry",
+    "xiaohongshu",
+    "wechat",
+    "douyin",
+    "csv",
+    "chinese",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/penprint.html",
+  "repository": "https://github.com/gifts1912/writing-style-content-analytics-penprint",
+  "packageNames": {
+    "harness": "dsh-writing-style-content-analytics-penprint",
+    "mcp": "writing-style-content-analytics-penprint-mcp"
+  },
+  "category": "productivity"
+}

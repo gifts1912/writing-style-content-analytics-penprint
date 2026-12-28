@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.zhiyuanv/penprint",
+  "title": "Writing Style & Content Analytics · PenPrint",
+  "description": "Writing style & content analytics: learn your voice from past posts and analyze CSV/Excel exports.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/penprint.html",
+  "icons": [
+    {
+      "src": "https://www.zhiyuanv.com/assets/icons/penprint.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/gifts1912/writing-style-content-analytics-penprint",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "writing-style-content-analytics-penprint-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

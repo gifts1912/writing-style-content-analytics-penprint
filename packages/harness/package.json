@@ -1,0 +1,80 @@
+{
+  "name": "dsh-writing-style-content-analytics-penprint",
+  "version": "0.1.0",
+  "description": "Writing style & content analytics for creators: learn your brand voice from past posts, find what works from Xiaohongshu, WeChat or Douyin exports (CSV, Excel), suggest topics not covered, check drafts sound like you. Local.",
+  "homepage": "https://zhiyuanv.com/penprint.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/writing-style-content-analytics-penprint.git",
+    "directory": "packages/harness"
+  },
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "写作风格学习",
+    "账号复盘",
+    "写作风格",
+    "文风",
+    "文风学习",
+    "数据复盘",
+    "选题灵感",
+    "爆款选题",
+    "选题",
+    "复盘",
+    "风格卡",
+    "自媒体",
+    "新榜",
+    "千瓜",
+    "writing style",
+    "style",
+    "content analytics",
+    "brand voice",
+    "style guide",
+    "topic ideas",
+    "creator analytics",
+    "xiaohongshu",
+    "deepseek",
+    "mcp",
+    "penprint"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "skills",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "LICENSE.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
