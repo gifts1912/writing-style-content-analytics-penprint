@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.4] - 2026-12-29
+
+- Improved bilingual search metadata, Inkmap-style interactive walkthrough GIFs, and DeepSeek Harness discovery indexing.
+
+## 0.1.3 (2026-12-29)
+
+- Count successful CLI imports, performance analysis, style packs and checks without counting demos or unconfirmed mappings.
+
 ## 0.1.2 (2026-12-28)
 
 - **Zero Raw PII Persistence**: Redacted phone numbers, WeChat IDs (`wxid_`), national IDs, emails, and `@handles` are now salted-hashed before writing to disk (`0o700` dirs / `0o600` files) with read-only `HOME` sandbox fallback.

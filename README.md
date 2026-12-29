@@ -1,6 +1,6 @@
 # Writing Style & Content Analytics · PenPrint
 
-Writing style & content analytics for creators: learn your brand voice from past posts, find what works from Xiaohongshu, WeChat or Douyin exports (CSV, Excel), suggest topics not covered, check drafts sound like you. Local.
+Writing style & content analytics: learn your personal brand voice and style guide from past posts, run creator analytics on Xiaohongshu (RedNote), WeChat or Douyin CSV/Excel exports, suggest deduped topic ideas, check draft style locally.
 
 ![PenPrint Overview](https://www.zhiyuanv.com/gifs/demo-penprint-en.gif)
 
@@ -14,7 +14,7 @@ Writing style & content analytics for creators: learn your brand voice from past
 
 # 写作风格学习与账号复盘 · PenPrint
 
-写作风格学习与账号复盘：从旧稿做文风学习生成风格卡，读小红书、公众号、抖音后台导出的Excel或CSV做数据复盘，挖掘爆款选题与选题灵感并与旧稿查重，检查新稿像不像你；数据存本机。
+写作风格学习与账号复盘：从旧稿做个人文风与文风学习生成风格卡辅助去AI味、去AI腔，读公众号、抖音数据做小红书复盘与数据复盘（Excel/CSV），挖掘爆款选题与选题灵感并查重，检查新稿像不像你；存本机。
 
 ![PenPrint 中文界面演示](https://www.zhiyuanv.com/gifs/demo-penprint-zh.gif)
 
