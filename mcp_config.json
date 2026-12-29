@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "writing-style-content-analytics-penprint-mcp@0.1.2",
+        "writing-style-content-analytics-penprint-mcp@0.1.3",
         "mcp"
       ]
     }
