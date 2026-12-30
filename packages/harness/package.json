@@ -1,6 +1,6 @@
 {
   "name": "dsh-writing-style-content-analytics-penprint",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Writing style & content analytics: learn your personal brand voice and style guide from past posts, run creator analytics on Xiaohongshu (RedNote), WeChat or Douyin CSV/Excel exports, suggest deduped topic ideas, check draft style locally.",
   "homepage": "https://zhiyuanv.com/penprint.html",
   "repository": {
